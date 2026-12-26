@@ -1,0 +1,4 @@
+thesi,ora,pressure_device_hPa,temp_DHT11_C,altitude_screen_m,pressure_local_station_hPa,temp_station_C,pressure_thissio_hPa,latitude,longitude,altitude_reference_m
+1,18:50,978.6,22.5,365.8,1019.2,19.5,1019.3,37.982062,23.814453,367.6
+2,19:10,972.0,21.1,422.1,1019.2,19.5,1019.5,37.992153,23.822821,417.4
+3,19:50,991.0,21.8,255.5,1018.4,18.8,1019.8,38.002724,23.828385,267.6
